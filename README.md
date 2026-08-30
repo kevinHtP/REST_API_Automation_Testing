@@ -38,4 +38,3 @@ API yang diuji pada proyek ini adalah layanan API publik dari [Reqres.in](https:
 ## 📊 Contoh Laporan (Reporting)
 Framework Pytest dalam proyek ini telah dikonfigurasi untuk secara otomatis menghasilkan laporan pengujian (Test Report) dalam bentuk file HTML. File `report_api.html` dapat dibuka di *browser* apa pun untuk melihat detail kelulusan skenario tes.
 
-*(Tambahkan screenshot atau gambar dari file report_api.html milikmu di sini agar perekrut bisa langsung melihat hasilnya)*
